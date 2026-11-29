@@ -5,6 +5,7 @@
 using namespace std;
 
 int main(){
+    srand(static_cast<unsigned>(time(nullptr)));
     
     const int SIZE = 15;
     int arr[SIZE];
