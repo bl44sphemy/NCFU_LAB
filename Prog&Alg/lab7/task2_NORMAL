@@ -9,17 +9,17 @@ int main(){
 
     int matrix[ROWS][COLS];
 
-    int x3 = 0;
+    int summX3 = 0;
 
     for (int i = 0; i < ROWS; i++){
         for (int j = 0; j < COLS; j++){
             matrix[i][j] = 1 + rand() % 20;
             if (matrix[i][j] % 3 == 0){
-                x3++;
+                summX3 += matrix[i][j];
                 std::cout << "matrix[" << i << "][" << j << "] = " << matrix[i][j] << std::endl;
             }
         }
     }
-    std::cout << x3 << std::endl;
+    std::cout << summX3 << std::endl;
     return 0;
 }
