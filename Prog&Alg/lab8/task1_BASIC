@@ -1,0 +1,15 @@
+#include <iostream>
+
+double rectanglePerimeter(double a, double b){
+    return (a+b)*2;
+}
+
+int main(){
+    int a = 12;
+    int b = 23;
+
+    double perimeter = rectanglePerimeter(a, b);
+    std::cout << perimeter;
+
+    return 0;
+}
