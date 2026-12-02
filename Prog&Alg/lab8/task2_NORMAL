@@ -1,0 +1,25 @@
+#include <iostream>
+
+bool isPalindrome(int n){
+    int original = n;
+    int reversed = 0;
+    while (n > 0){
+        int digit = n % 10;
+        reversed = reversed * 10 + digit;
+        n /= 10;
+    }
+    return original == reversed;
+}
+
+int main(){
+    int a = 111;
+
+    double palindrome = isPalindrome(a);
+    if (palindrome){
+        std::cout << "This number is palindrome!";
+    } else {
+        std::cout << "This number is NOT palindrome!";
+    }
+
+    return 0;
+}
