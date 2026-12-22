@@ -1,0 +1,19 @@
+#include <iostream>
+
+void square (int& value){
+    value = value * value;
+}
+
+int main(){
+
+    int a;
+
+    std::cout << "Enter the number: " << std::endl;
+    std::cin >> a;
+
+    square(a);
+
+    std::cout << "The square of the number: " << a << std::endl;
+
+    return 0;
+}
