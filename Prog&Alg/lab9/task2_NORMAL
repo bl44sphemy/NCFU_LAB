@@ -1,0 +1,32 @@
+#include <iostream>
+
+bool isPalindrome(int n){
+
+    int m = 0;
+    int temp = n;
+
+    while(n){
+        m = m * 10 + n % 10;
+        n /= 10;
+    }
+
+    return m == temp;
+}
+
+int main(){
+
+    int a;
+
+    std::cout << "Enter the number: " << std::endl;
+    std::cin >> a;
+
+    bool palindrome = isPalindrome(a);
+
+    if(palindrome){
+        std::cout << "Your number is palindrome!" << std::endl;
+    } else {
+        std::cout << "Your number is not palindrome!" << std::endl;
+    }
+
+    return 0;
+}
