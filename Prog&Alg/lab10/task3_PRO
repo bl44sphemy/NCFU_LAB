@@ -1,0 +1,59 @@
+#include <iostream>
+#include <random>
+#include <vector>
+#include <algorithm>
+
+bool binSearch (std::vector<int> massive, int element){
+
+    int left = 0;
+    int right = massive.size() - 1;
+
+    int middle;
+
+    while(left <= right){
+        middle = (left + right) / 2;
+
+        if (massive[middle] == element){
+            return 1;
+        } 
+        
+        if (massive[middle] < element){
+            left = middle + 1;
+        } else {
+            right = middle - 1;
+        }
+    }
+    
+    return 0;
+}
+
+int main(){
+    srand(static_cast<unsigned>(time(nullptr)));
+
+    int SIZE;
+    int element;
+
+    std::cout << "Enter the size of massive: " << std::endl;
+    std::cin >> SIZE;
+
+    std::vector<int> massive(SIZE);
+
+    for (int i = 0; i < SIZE; i++){
+        massive[i] = 1 + rand() % 100;
+    }
+
+    std::cout << "Your massive: " << std::endl;
+
+    for (int i = 0; i < SIZE; i++){
+        std::cout << massive[i] << " ";
+    }
+
+    std::cout << "\n" << "Enter your number to find: " << std::endl;
+    std::cin >> element;
+
+    std::sort(massive.begin(), massive.end());
+
+    std::cout << binSearch(massive, element);
+    
+    return 0;
+}
