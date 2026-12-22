@@ -1,0 +1,29 @@
+#include <iostream>
+#include <string>
+#include <algorithm>
+
+void replaceChar(std::string& str, char oldChar, char newChar){
+    std::replace(str.begin(), str.end(), oldChar, newChar);
+}
+
+int main(){
+    
+    std::string str;
+    char oldChar;
+    char newChar;
+
+    std::cout << "Enter your string: " << std::endl;
+    std::cin >> str;
+
+    std::cout << "Enter the character you want to replace: " << std::endl;
+    std::cin >> oldChar;
+
+    std::cout << "Enter the character you want to replace with: " << std::endl;
+    std::cin >> newChar;
+
+    replaceChar(str, oldChar, newChar);
+
+    std::cout << str;
+
+    return 0;
+}
