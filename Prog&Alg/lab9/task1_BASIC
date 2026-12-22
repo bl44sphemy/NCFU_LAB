@@ -1,0 +1,22 @@
+#include <iostream>
+
+double rectanglePerimeter(double a, double b){
+    return ((a+b)*2);
+}
+
+int main(){
+    
+    double a;
+    double b;
+
+    std::cout << "Enter the length of rectangle: " << std::endl;
+
+    std::cin >> a;
+    std::cin >> b;
+
+    double perimeter = rectanglePerimeter(a, b);
+
+    std::cout << "The peremeter of rectangle: " << perimeter << std::endl;
+
+    return 0;
+}
