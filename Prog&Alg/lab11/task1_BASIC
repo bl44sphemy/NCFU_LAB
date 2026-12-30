@@ -1,0 +1,17 @@
+#include <iostream>
+
+void swap(int* a, int* b){
+    if (!a || !b) return;
+    int temp = *a;
+    *a = *b;
+    *b = temp;
+}
+
+int main(){
+    int x = 3;
+    int y = 2;
+
+    swap(&x, &y);
+    std::cout << x << " " << y << std::endl;
+    return 0;
+}
