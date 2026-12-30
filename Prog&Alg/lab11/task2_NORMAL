@@ -1,0 +1,31 @@
+#include <iostream>
+#include <cstdlib>
+
+void multiplyArray(int* arr, int size, int factor){
+    for(int* i = arr; i < arr + size; i++){
+        *i = *i * factor;
+    }
+}
+
+int main(){
+    srand(static_cast<unsigned>(time(nullptr)));
+
+    const int SIZE = 4;
+    int arr[SIZE];
+
+    for(int i = 0; i < SIZE; i++){
+        arr[i] = 1 + rand() % 100;
+        std::cout << arr[i] << " ";
+    }
+
+    std::cout<< " " << std::endl;
+
+    multiplyArray(arr, SIZE, 3);
+    
+    for(int i = 0; i < SIZE; i++){
+        std::cout << arr[i] << " ";
+    }
+
+    return 0;
+
+}
